@@ -57,7 +57,7 @@
                      <option value='male'>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp Male &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp    </option>
                      <option value='female'>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp Female &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp </option></select>
                 <br><br>
-            Phone Number: <input type="text" name="user_fullname" style = "font-size:20px"><br><br>
+            Phone Number: <input type="text" name="user_number" style = "font-size:20px"><br><br>
             Password: <input type="password" name="user_password" style = "font-size:20px"/><br><br>
             <input type="submit" value="Update" style = "font-size:20px" class="button">
             <a href = "ViewCustomerList.jsp"><input type = "button" value = "View Cust" style = "font-size:20px" class="button"></a>

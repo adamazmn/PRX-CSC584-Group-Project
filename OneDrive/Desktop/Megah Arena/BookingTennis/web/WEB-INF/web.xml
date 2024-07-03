@@ -8,6 +8,17 @@
     <welcome-file-list>
         <welcome-file>Login.jsp</welcome-file>
     </welcome-file-list>
+    
+    <servlet>
+    <servlet-name>ConfirmRegisterServlet</servlet-name>
+    <servlet-class>controller.ConfirmRegisterServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>ConfirmRegisterServlet</servlet-name>
+    <url-pattern>/ConfirmRegisterServlet</url-pattern>
+  </servlet-mapping>
+    
     <resource-ref>
         <res-ref-name>jdbc/myDatasource</res-ref-name>
         <res-type>javax.sql.DataSource</res-type>

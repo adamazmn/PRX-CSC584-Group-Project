@@ -29,8 +29,9 @@
         <center>
         <br>
         <h1><b>Court List</b></h1>
-        <center><h3>PVC Court ID : 1-7</h3></center>
-        <center><h3>Rubber Court ID : 8-14</h3></center>
+        <center><h3>Hard Court ID : 1-4</h3></center>
+        <center><h3>Grass Court ID : 5-8</h3></center>
+        <center><h3>Clay Court ID : 9-12</h3></center>
                 <sql:query var="result" dataSource="${myDatasource}">
                     SELECT * FROM APP.COURT
                 </sql:query>
